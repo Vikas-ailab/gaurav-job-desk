@@ -1,14 +1,113 @@
 {
   "meta": {
-    "lastRefreshed": "2026-12-02T17:16:03.159Z",
+    "lastRefreshed": "2026-12-03T18:58:54.418Z",
     "sourcesChecked": "Lever:Brillio, Ashby:Toku, Ashby:Interface.ai, Ashby:Sarvam, Exotel official careers (Trakstar), Arbeitnow, Arbeitnow, Arbeitnow, Remotive (6-hour cache)",
     "sourceErrors": [],
-    "listingCount": 14,
+    "listingCount": 17,
     "windowDays": 90,
     "locationRule": "Bengaluru office/hybrid/remote; outside Bengaluru fully remote India or worldwide only",
     "note": "Published by source API at collection time. Always open the original employer or job-board listing to confirm it remains accepting applications."
   },
   "jobs": [
+    {
+      "title": "Partnership Manager, Samvaad Self-Serve",
+      "company": "Sarvam",
+      "location": "Bengaluru",
+      "workMode": "OnSite",
+      "remote": false,
+      "posted": "2026-12-03T08:53:03.329+00:00",
+      "url": "https://jobs.ashbyhq.com/sarvam/69cbffb0-2148-4096-aca4-6158821a71ad",
+      "description": "ABOUT SARVAM Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam works with leading enterprises and public institutions and is backed by Lightspeed, Peak XV, and Khosla Ventures. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. ABOUT THE ROLE As Partnerships Lead at Samvaad, you will design and scale our indirect go-to-market strategy. Voice AI works best when it’s seamlessly embedded into the tools businesses already run and your job is to make Samvaad the default voice automation layer across high-impact verticals. You’ll pinpoint leading vertical SaaS platforms, telephony providers, and implementation agencies, negotiate commercial agreements (from referral to embedded and white-label), and work closely with our solutions and product teams to take integrations live. Once launched, you’ll act as a force multiplier enabling partner sales teams to close deals independently while turning early wins into scalable vertical playbooks. WHAT YOU WILL DO - Work the self-serve funnel: rank signups by usage and fit, and reach the promising ones within hours, not days. - Run sharp discovery and demos covering call workflows, volumes, languages, integrations and the outcome the customer is paying for. - Scope pilots with clear success metrics, then convert them to paid plans and longer-term contracts. - Build the ROI case: cost per call and cost per outcome against the customer's current team or vendor. - Close and expand: pricing, minute commitments and upsells as usage grows. - Hand over cleanly to solutions and support for go-live, and keep pipeline and forecasts accurate in the CRM. - Tell product what stops users from paying, with evidence. WHAT YOU BRING - 2 to 5 years in B2B SaaS sales (inside sales, account executive or product-led sales) with a record of closing, not just setting meetings. - Comfort with technical conversations: APIs, CRM and telephony integrations, call flows and latency. - ROI-first selling, with the numbers to back it. - High tempo: many conversations a week, short sales cycles, fast follow-ups. - Sharp writing, since most first touches happen over email and WhatsApp. GOOD TO HAVE - You have sold to Indian SMB or mid-market companies. - Experience in voice AI, CPaaS, contact centre or conversational AI. - Fluency in one or more Indian languages. WHY SARVAM? Sarvam is a fast-moving, high talent-density team building full-stack AI for India, working on problems that push the frontiers of AI with real population-scale impact. - Work alongside researchers, engineers, builders, and business leaders who move fast and hold each other to a very high bar - High ownership and high impact, from day one - Everything we do is AI-first, from the way we build and ship to the way we think about problems - You can work on problems that could change how an entire country learns, works, and communicates If you want to work on problems at the frontier of AI in India, Sarvam is the place to be.",
+      "source": "Ashby Careers",
+      "jobType": "FullTime",
+      "tags": [
+        "Partnership"
+      ],
+      "fitScore": 70,
+      "scoreBreakdown": {
+        "technical": 3,
+        "experience": 20,
+        "seniority": 15,
+        "domain": 12,
+        "location": 10,
+        "leadership": 10
+      },
+      "matchedSkills": [
+        "SLA"
+      ],
+      "missingSkills": [],
+      "mustHavePass": null,
+      "id": "400964994a5cb0bc45eb",
+      "verified": true,
+      "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
+      "checkedAt": "2026-12-03T18:58:51.653Z"
+    },
+    {
+      "title": "Sales Specialist, Samvaad Self-Serve",
+      "company": "Sarvam",
+      "location": "Bengaluru",
+      "workMode": "OnSite",
+      "remote": false,
+      "posted": "2026-12-03T07:25:36.949+00:00",
+      "url": "https://jobs.ashbyhq.com/sarvam/032660c9-26bc-4889-baa1-9bbcee1c23fc",
+      "description": "ABOUT SARVAM Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam works with leading enterprises and public institutions and is backed by Lightspeed, Peak XV, and Khosla Ventures. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. ABOUT THE ROLE As a Sales Specialist for Samvaad Self-Serve, you sit right at the intersection of product usage and revenue. Businesses discover Samvaad every day and start building on their own, you’re the reason they stay, scale, and sign annual contracts. You will manage a high-velocity pipeline of inbound and product-qualified leads, engaging promising accounts within hours of signup. You’ll dig into their current call volumes, integrations, and unit economics to build a clear financial case for switching to Samvaad, scope focused pilots, and close deals. Beyond hitting quota, you’ll act as the voice of the self-serve customer feeding real-world friction points back to our product team to make the platform even easier to adopt. WHAT YOU WILL DO - Work the self-serve funnel: rank signups by usage and fit, and reach the promising ones within hours, not days. - Run sharp discovery and demos covering call workflows, volumes, languages, integrations and the outcome the customer is paying for. - Scope pilots with clear success metrics, then convert them to paid plans and longer-term contracts. - Build the ROI case: cost per call and cost per outcome against the customer's current team or vendor. - Close and expand: pricing, minute commitments and upsells as usage grows. - Hand over cleanly to solutions and support for go-live, and keep pipeline and forecasts accurate in the CRM. - Tell product what stops users from paying, with evidence. WHAT YOU BRING - 2 to 5 years in B2B SaaS sales (inside sales, account executive or product-led sales) with a record of closing, not just setting meetings. - Comfort with technical conversations: APIs, CRM and telephony integrations, call flows and latency. - ROI-first selling, with the numbers to back it. - High tempo: many conversations a week, short sales cycles, fast follow-ups. - Sharp writing, since most first touches happen over email and WhatsApp. GOOD TO HAVE - You have sold to Indian SMB or mid-market companies. - Experience in voice AI, CPaaS, contact centre or conversational AI. - Fluency in one or more Indian languages. WHY SARVAM? Sarvam is a fast-moving, high talent-density team building full-stack AI for India, working on problems that push the frontiers of AI with real population-scale impact. - Work alongside researchers, engineers, builders, and business leaders who move fast and hold each other to a very high bar - High ownership and high impact, from day one - Everything we do is AI-first, from the way we build and ship to the way we think about problems - You can work on problems that could change how an entire country learns, works, and communicates If you want to work on problems at the frontier of AI in India, Sarvam is the place to be.",
+      "source": "Ashby Careers",
+      "jobType": "FullTime",
+      "tags": [
+        "Sales/GTM"
+      ],
+      "fitScore": 66,
+      "scoreBreakdown": {
+        "technical": 3,
+        "experience": 20,
+        "seniority": 15,
+        "domain": 8,
+        "location": 10,
+        "leadership": 10
+      },
+      "matchedSkills": [
+        "SLA"
+      ],
+      "missingSkills": [],
+      "mustHavePass": null,
+      "id": "79f73e68f9210c0699dd",
+      "verified": true,
+      "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
+      "checkedAt": "2026-12-03T18:58:51.653Z"
+    },
+    {
+      "title": "ISV Partner Lead",
+      "company": "Sarvam",
+      "location": "Bengaluru",
+      "workMode": "OnSite",
+      "remote": false,
+      "posted": "2026-12-03T06:44:22.813+00:00",
+      "url": "https://jobs.ashbyhq.com/sarvam/e1a225b5-70a1-49a7-a9bf-bdad1bafe34d",
+      "description": "ABOUT SARVAM Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam works with leading enterprises and public institutions and is backed by Lightspeed, Peak XV, and Khosla Ventures. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. ABOUT THE ROLE Sarvam is building foundational AI capabilities spanning Voice AI, Model APIs, and Document AI tailored for India and global enterprises. We are looking for an entrepreneurial ISV Partnerships Lead to build our Independent Software Vendor (ISV) ecosystem from the ground up. In this high-ownership, quota-carrying role, you will recruit, sign, and scale horizontal and vertical software vendors that embed Sarvam’s AI stack into their core products. You will work shoulder-to-shoulder with our ISV Sales Lead and Partner Forward Deployed Engineers (FDEs) to turn technical integrations into repeatable, high-velocity co-sell revenue. WHAT YOU WILL DO - Map and prospect high-potential SaaS, CPaaS, and vertical software targets across India and global markets - Pitch Sarvam’s product value proposition to C-level, product, and engineering stakeholders - Structure and negotiate bespoke commercial agreements including OEM, white-label, revenue-share, and API consumption models—and drive contracts to execution - Collaborate closely with the ISV Sales Lead to build joint account plans and unlock enterprise end-customer opportunities with signed partners - Lead joint deal reviews, align field sales teams, and co-sell alongside partner reps to accelerate deal velocity and win rates - Track technical onboarding and integration milestones in partnership with the Partner FDE to ensure fast time-to-market for embedded solutions - Run Quarterly Business Reviews (QBRs) with strategic partners to evaluate joint pipeline health, product adoption, and expansion opportunities - Maintain rigorous forecasting, attribution, and reporting in HubSpot for the Head of Partnerships WHAT YOU BRING - Proven ISV Track Record: Demonstrated experience in ISV, technology partnerships, or strategic alliances at a high-growth SaaS, CPaaS, or AI company, with a history of signing and scaling ISV/OEM partners - Commercial Acumen: Hands-on expertise structuring complex commercial constructs (OEM licensing, white-label agreements, revenue-share models, and cloud marketplaces) - Quota Ownership: Direct ownership of partner-sourced/co-sold revenue targets and a relentless focus on pipeline conversion - Enterprise Network: Deep, active relationships across the Indian enterprise and B2B software ecosystem - Technical Fluency: Comfortable leading architectural and product-level conversations GOOD TO HAVE - Domain background in Conversational AI, contact-center software, or CPaaS. - Existing network within the BFSI or insurance ISV ecosystem. - Experience navigating hyperscaler co-sell programs (e.g., AWS ISV Accelerate, Microsoft Commercial Marketplace / Co-Sell). - Prior experience building a partner program or ISV motion from zero to one. WHY SARVAM? Sarvam is a fast-moving, high talent-density team building full-stack AI for India, working on problems that push the frontiers of AI with real population-scale impact. - Work alongside researchers, engineers, builders, and business leaders who move fast and hold each other to a very high bar - High ownership and high impact, from day one - Everything we do is AI-first, from the way we build and ship to the way we think about problems - You can work on problems that could change how an entire country learns, works, and communicates If you want to work on problems at the frontier of AI in India, Sarvam is the place to be.",
+      "source": "Ashby Careers",
+      "jobType": "FullTime",
+      "tags": [
+        "Partnership"
+      ],
+      "fitScore": 56,
+      "scoreBreakdown": {
+        "technical": 3,
+        "experience": 14,
+        "seniority": 15,
+        "domain": 4,
+        "location": 10,
+        "leadership": 10
+      },
+      "matchedSkills": [
+        "SLA"
+      ],
+      "missingSkills": [],
+      "mustHavePass": null,
+      "id": "8fb3ba92d46f7b0ddcaf",
+      "verified": true,
+      "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
+      "checkedAt": "2026-12-03T18:58:51.654Z"
+    },
     {
       "company": "Toku",
       "title": "L2 Technical Support Lead – SIP and VoIP",
@@ -28,7 +127,7 @@
         "SLA"
       ],
       "posted": "",
-      "checkedAt": "2026-12-02T17:15:59.022Z",
+      "checkedAt": "2026-12-03T18:58:51.455Z",
       "fitScore": 64,
       "scoreBreakdown": {
         "technical": 3,
@@ -66,7 +165,7 @@
         "Webhooks"
       ],
       "posted": "",
-      "checkedAt": "2026-12-02T17:15:59.023Z",
+      "checkedAt": "2026-12-03T18:58:51.456Z",
       "fitScore": 59,
       "scoreBreakdown": {
         "technical": 3,
@@ -104,7 +203,7 @@
         "Project Management"
       ],
       "posted": "",
-      "checkedAt": "2026-12-02T17:15:59.023Z",
+      "checkedAt": "2026-12-03T18:58:51.456Z",
       "fitScore": 70,
       "scoreBreakdown": {
         "technical": 0,
@@ -145,7 +244,7 @@
         "Solution Architecture"
       ],
       "posted": "",
-      "checkedAt": "2026-12-02T17:15:59.023Z",
+      "checkedAt": "2026-12-03T18:58:51.456Z",
       "fitScore": 70,
       "scoreBreakdown": {
         "technical": 0,
@@ -187,7 +286,7 @@
         "IVR"
       ],
       "posted": "",
-      "checkedAt": "2026-12-02T17:15:59.023Z",
+      "checkedAt": "2026-12-03T18:58:51.456Z",
       "fitScore": 70,
       "scoreBreakdown": {
         "technical": 0,
@@ -226,7 +325,7 @@
         "Customer Success"
       ],
       "posted": "",
-      "checkedAt": "2026-12-02T17:15:59.024Z",
+      "checkedAt": "2026-12-03T18:58:51.456Z",
       "fitScore": 70,
       "scoreBreakdown": {
         "technical": 0,
@@ -273,7 +372,7 @@
       "id": "6dc6c299fdf0ea7116b1",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-02T17:16:00.210Z"
+      "checkedAt": "2026-12-03T18:58:52.210Z"
     },
     {
       "title": "Associate TPM /Technical Project Manager-(Chatbot Delivery)",
@@ -305,7 +404,7 @@
       "id": "717b0a2d6ea9e8b37d5d",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-02T17:16:00.500Z"
+      "checkedAt": "2026-12-03T18:58:52.434Z"
     },
     {
       "title": "Enterprise Customer Success Manager",
@@ -336,7 +435,7 @@
       "id": "28ce7e4f5cdf9cc97391",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-02T17:16:00.840Z"
+      "checkedAt": "2026-12-03T18:58:52.655Z"
     },
     {
       "title": "Head of Customer Success - India",
@@ -367,7 +466,7 @@
       "id": "e32d664605301ddcedc4",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-02T17:16:01.177Z"
+      "checkedAt": "2026-12-03T18:58:52.876Z"
     },
     {
       "title": "Implementation Engineer",
@@ -396,7 +495,7 @@
       "id": "945213215108c10c3cdc",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-02T17:16:01.503Z"
+      "checkedAt": "2026-12-03T18:58:53.147Z"
     },
     {
       "title": "Principal Engineer (Voice Platform)",
@@ -429,7 +528,7 @@
       "id": "ca65bbe3da5a608a6eb5",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-02T17:16:01.838Z"
+      "checkedAt": "2026-12-03T18:58:53.407Z"
     },
     {
       "title": "Principal Engineer (Voice4AI)",
@@ -462,7 +561,7 @@
       "id": "887051c3419b7d90d7fb",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-02T17:16:02.112Z"
+      "checkedAt": "2026-12-03T18:58:53.617Z"
     },
     {
       "title": "Product Support Engineer",
@@ -493,7 +592,7 @@
       "id": "1e1d248637210f35e134",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-02T17:16:02.422Z"
+      "checkedAt": "2026-12-03T18:58:53.878Z"
     }
   ]
 }
