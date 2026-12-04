@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastRefreshed": "2026-12-04T09:53:03.764Z",
+    "lastRefreshed": "2026-12-04T18:36:44.187Z",
     "sourcesChecked": "Lever:Brillio, Ashby:Toku, Ashby:Interface.ai, Ashby:Sarvam, Exotel official careers (Trakstar), Arbeitnow, Arbeitnow, Arbeitnow, Remotive (6-hour cache)",
     "sourceErrors": [],
     "listingCount": 17,
@@ -40,7 +40,7 @@
       "id": "400964994a5cb0bc45eb",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-04T09:53:00.657Z"
+      "checkedAt": "2026-12-04T18:36:39.976Z"
     },
     {
       "title": "Sales Specialist, Samvaad Self-Serve",
@@ -73,7 +73,7 @@
       "id": "79f73e68f9210c0699dd",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-04T09:53:00.659Z"
+      "checkedAt": "2026-12-04T18:36:39.976Z"
     },
     {
       "title": "ISV Partner Lead",
@@ -106,7 +106,7 @@
       "id": "8fb3ba92d46f7b0ddcaf",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-04T09:53:00.659Z"
+      "checkedAt": "2026-12-04T18:36:39.978Z"
     },
     {
       "company": "Toku",
@@ -127,7 +127,7 @@
         "SLA"
       ],
       "posted": "",
-      "checkedAt": "2026-12-04T09:53:00.520Z",
+      "checkedAt": "2026-12-04T18:36:39.725Z",
       "fitScore": 64,
       "scoreBreakdown": {
         "technical": 3,
@@ -165,7 +165,7 @@
         "Webhooks"
       ],
       "posted": "",
-      "checkedAt": "2026-12-04T09:53:00.520Z",
+      "checkedAt": "2026-12-04T18:36:39.725Z",
       "fitScore": 59,
       "scoreBreakdown": {
         "technical": 3,
@@ -203,7 +203,7 @@
         "Project Management"
       ],
       "posted": "",
-      "checkedAt": "2026-12-04T09:53:00.521Z",
+      "checkedAt": "2026-12-04T18:36:39.725Z",
       "fitScore": 70,
       "scoreBreakdown": {
         "technical": 0,
@@ -244,7 +244,7 @@
         "Solution Architecture"
       ],
       "posted": "",
-      "checkedAt": "2026-12-04T09:53:00.521Z",
+      "checkedAt": "2026-12-04T18:36:39.725Z",
       "fitScore": 70,
       "scoreBreakdown": {
         "technical": 0,
@@ -286,7 +286,7 @@
         "IVR"
       ],
       "posted": "",
-      "checkedAt": "2026-12-04T09:53:00.521Z",
+      "checkedAt": "2026-12-04T18:36:39.726Z",
       "fitScore": 70,
       "scoreBreakdown": {
         "technical": 0,
@@ -325,7 +325,7 @@
         "Customer Success"
       ],
       "posted": "",
-      "checkedAt": "2026-12-04T09:53:00.521Z",
+      "checkedAt": "2026-12-04T18:36:39.726Z",
       "fitScore": 70,
       "scoreBreakdown": {
         "technical": 0,
@@ -372,7 +372,7 @@
       "id": "6dc6c299fdf0ea7116b1",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-04T09:53:01.266Z"
+      "checkedAt": "2026-12-04T18:36:40.976Z"
     },
     {
       "title": "Associate TPM /Technical Project Manager-(Chatbot Delivery)",
@@ -404,7 +404,7 @@
       "id": "717b0a2d6ea9e8b37d5d",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-04T09:53:01.481Z"
+      "checkedAt": "2026-12-04T18:36:41.318Z"
     },
     {
       "title": "Enterprise Customer Success Manager",
@@ -435,7 +435,7 @@
       "id": "28ce7e4f5cdf9cc97391",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-04T09:53:01.767Z"
+      "checkedAt": "2026-12-04T18:36:41.692Z"
     },
     {
       "title": "Head of Customer Success - India",
@@ -466,7 +466,7 @@
       "id": "e32d664605301ddcedc4",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-04T09:53:02.041Z"
+      "checkedAt": "2026-12-04T18:36:42.032Z"
     },
     {
       "title": "Implementation Engineer",
@@ -495,7 +495,7 @@
       "id": "945213215108c10c3cdc",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-04T09:53:02.316Z"
+      "checkedAt": "2026-12-04T18:36:42.305Z"
     },
     {
       "title": "Principal Engineer (Voice Platform)",
@@ -528,7 +528,7 @@
       "id": "ca65bbe3da5a608a6eb5",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-04T09:53:02.578Z"
+      "checkedAt": "2026-12-04T18:36:42.579Z"
     },
     {
       "title": "Principal Engineer (Voice4AI)",
@@ -561,7 +561,7 @@
       "id": "887051c3419b7d90d7fb",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-04T09:53:02.787Z"
+      "checkedAt": "2026-12-04T18:36:42.899Z"
     },
     {
       "title": "Product Support Engineer",
@@ -592,7 +592,7 @@
       "id": "1e1d248637210f35e134",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-04T09:53:03.005Z"
+      "checkedAt": "2026-12-04T18:36:43.261Z"
     }
   ]
 }
