@@ -1,9 +1,9 @@
 {
   "meta": {
-    "lastRefreshed": "2026-12-07T04:14:22.841Z",
+    "lastRefreshed": "2026-12-07T15:27:38.117Z",
     "sourcesChecked": "Lever:Brillio, Ashby:Toku, Ashby:Interface.ai, Ashby:Sarvam, Exotel official careers (Trakstar), Arbeitnow, Arbeitnow, Arbeitnow, Remotive (6-hour cache)",
     "sourceErrors": [],
-    "listingCount": 17,
+    "listingCount": 15,
     "windowDays": 90,
     "locationRule": "Bengaluru office/hybrid/remote; outside Bengaluru fully remote India or worldwide only",
     "note": "Published by source API at collection time. Always open the original employer or job-board listing to confirm it remains accepting applications."
@@ -40,7 +40,7 @@
       "id": "400964994a5cb0bc45eb",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-07T04:14:19.264Z"
+      "checkedAt": "2026-12-07T15:27:35.612Z"
     },
     {
       "title": "Sales Specialist, Samvaad Self-Serve",
@@ -73,7 +73,7 @@
       "id": "79f73e68f9210c0699dd",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-07T04:14:19.264Z"
+      "checkedAt": "2026-12-07T15:27:35.612Z"
     },
     {
       "title": "ISV Partner Lead",
@@ -106,7 +106,7 @@
       "id": "8fb3ba92d46f7b0ddcaf",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-07T04:14:19.266Z"
+      "checkedAt": "2026-12-07T15:27:35.613Z"
     },
     {
       "company": "Toku",
@@ -127,7 +127,7 @@
         "SLA"
       ],
       "posted": "",
-      "checkedAt": "2026-12-07T04:14:18.751Z",
+      "checkedAt": "2026-12-07T15:27:35.511Z",
       "fitScore": 64,
       "scoreBreakdown": {
         "technical": 3,
@@ -165,7 +165,7 @@
         "Webhooks"
       ],
       "posted": "",
-      "checkedAt": "2026-12-07T04:14:18.751Z",
+      "checkedAt": "2026-12-07T15:27:35.511Z",
       "fitScore": 59,
       "scoreBreakdown": {
         "technical": 3,
@@ -203,7 +203,7 @@
         "Project Management"
       ],
       "posted": "",
-      "checkedAt": "2026-12-07T04:14:18.752Z",
+      "checkedAt": "2026-12-07T15:27:35.511Z",
       "fitScore": 70,
       "scoreBreakdown": {
         "technical": 0,
@@ -244,7 +244,7 @@
         "Solution Architecture"
       ],
       "posted": "",
-      "checkedAt": "2026-12-07T04:14:18.752Z",
+      "checkedAt": "2026-12-07T15:27:35.511Z",
       "fitScore": 70,
       "scoreBreakdown": {
         "technical": 0,
@@ -286,7 +286,7 @@
         "IVR"
       ],
       "posted": "",
-      "checkedAt": "2026-12-07T04:14:18.752Z",
+      "checkedAt": "2026-12-07T15:27:35.511Z",
       "fitScore": 70,
       "scoreBreakdown": {
         "technical": 0,
@@ -325,7 +325,7 @@
         "Customer Success"
       ],
       "posted": "",
-      "checkedAt": "2026-12-07T04:14:18.752Z",
+      "checkedAt": "2026-12-07T15:27:35.511Z",
       "fitScore": 70,
       "scoreBreakdown": {
         "technical": 0,
@@ -372,39 +372,7 @@
       "id": "6dc6c299fdf0ea7116b1",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-07T04:14:20.183Z"
-    },
-    {
-      "title": "Associate TPM /Technical Project Manager-(Chatbot Delivery)",
-      "company": "Exotel",
-      "location": "Bengaluru",
-      "workMode": "On-site/Hybrid",
-      "remote": false,
-      "posted": "",
-      "url": "https://exotel.hire.trakstar.com/jobs/fk0zcwm/",
-      "description": "Associate TPM /Technical Project Manager-(Chatbot Delivery) at Exotel Techcom Pvt Ltd exotel.in Website Back to all openings See all the jobs at Exotel Techcom Pvt Ltd here: http://exotel.recruiterbox.com/jobs Associate TPM /Technical Project Manager-(Chatbot Delivery) Bengaluru , Karnataka , India | Customer Operations | Full-time Apply with Linkedin Apply with Indeed Apply About Exotel Exotel is the emerging market's leading full-stack customer engagement platform and business-focused virtual telecom operator. Founded in 2011, our cloud platform powers over 50 million daily engagements across voice, video and messaging for 6,000+ companies in 60+ countries, including Ola, Swiggy, Flipkart, Zomato, HDFC Bank and Urban Company. We run three product lines: communication APIs (CPaaS), a modern omnichannel cloud contact center, and a conversational AI platform. Our chatbots and virtual assistants serve 8 of India's top 10 banks, and we are building agentic AI experiences with some of the country's largest consumer brands. Experience: 5–8 years Location: Bengaluru (Domlur), with customer-site travel as needed · About the Team The Chatbot Delivery team is part of Exotel's Conversational AI delivery organisation and focuses exclusively on enterprise chatbot and virtual-assistant deployments across WhatsApp, web, in-app chat and other messaging channels. The team takes each deployment from signed deal to stable production, and keeps it performing after go-live. Role Summary You will own end-to-end delivery of enterprise chatbot projects: kickoff, requirements, conversation design sign-off, integrations, UAT, go-live, hypercare and handover. You'll be the single-threaded owner for the plan, risks, dependencies, timelines and customer communication, working closely with conversation designers, bot developers/FDEs, product and engineering, and the customer's IT, digital and security teams. This is a delivery and customer-outcomes role, not an engineering-manager role. You won't build the bots yourself, but you need enough technical depth to understand how they work, spot problems early and unblock them. Key Responsibilities Program ownership & delivery execution Own project plans, milestones, RAID logs and delivery governance for multiple concurrent enterprise chatbot deployments. Drive structured execution: kickoff → discovery workshops → use-case and conversation-flow sign-off → integrations → UAT → go-live → hypercare → handover to support. Maintain delivery artefacts: project plan, decision log, action tracker, UAT plan, cutover/go-live runbook and status reports. Customer-facing leadership Be the primary point of contact for the customer: run status calls, steering reviews and escalation calls, and keep stakeholders aligned on scope, timelines and acceptance criteria. Translate business goals (deflection, self-service, lead capture, collections, servicing) into clear use cases, journeys and success metrics. Manage scope changes and change requests with clear impact assessment and trade-offs. Chatbot solutioning & integrations Coordinate the build of intents, flows, FAQs/knowledge bases and LLM/GenAI-powered experiences with conversation designers and bot developers. Manage integration-heavy projects: REST APIs, webhooks, CRMs, core banking/LOS/LMS systems, ticketing tools, authentication/OTP flows and live-agent handover to the contact center. Own channel readiness, including WhatsApp Business API onboarding (templates, opt-ins, number/display-name approvals), web widgets and in-app SDKs. Quality, go-live & post-launch performance Plan and run UAT with the customer, including test cases for happy paths, fallbacks, edge cases and multilingual journeys. Own go-live readiness and hypercare; triage production issues with engineering and drive them to closure. Track and improve bot performance after launch: containment/deflection rate, fallback rate, intent accuracy, drop-offs, CSAT and adoption. InfoSec & compliance readiness Drive security and compliance workflows with enterprise customers (especially BFSI): security questionnaires, data-flow diagrams, PII/data-handling and access-control requirements, and approvals. What We're Looking For Must-have 5–8 years of project/program management, delivering customer-facing technical systems (SaaS, conversational AI, CCaaS/CPaaS or enterprise software). Hands-on delivery of chatbot, virtual assistant or conversational AI projects for enterprise customers, owned through UAT → go-live → hypercare. Working understanding of how chatbots are built: intents/entities, NLU, dialogue flows, fallbacks, and knowledge-base or LLM/RAG-based answering. Solid technical aptitude: comfortable reading API documentation, request/response payloads and logs, and following basic solution architecture. Experience managing API/CRM integrations alongside engineering teams. Strong client-facing execution: crisp written updates, stakeholder management, escalation handling and negotiation on scope an",
-      "source": "Exotel Careers",
-      "jobType": "Full-time",
-      "tags": [],
-      "fitScore": 76,
-      "scoreBreakdown": {
-        "technical": 6,
-        "experience": 20,
-        "seniority": 15,
-        "domain": 15,
-        "location": 10,
-        "leadership": 10
-      },
-      "matchedSkills": [
-        "REST API",
-        "SLA"
-      ],
-      "missingSkills": [],
-      "mustHavePass": true,
-      "id": "717b0a2d6ea9e8b37d5d",
-      "verified": true,
-      "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-07T04:14:20.472Z"
+      "checkedAt": "2026-12-07T15:27:36.164Z"
     },
     {
       "title": "Enterprise Customer Success Manager",
@@ -435,7 +403,7 @@
       "id": "28ce7e4f5cdf9cc97391",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-07T04:14:20.816Z"
+      "checkedAt": "2026-12-07T15:27:36.419Z"
     },
     {
       "title": "Head of Customer Success - India",
@@ -466,7 +434,7 @@
       "id": "e32d664605301ddcedc4",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-07T04:14:21.098Z"
+      "checkedAt": "2026-12-07T15:27:36.639Z"
     },
     {
       "title": "Implementation Engineer",
@@ -495,40 +463,7 @@
       "id": "945213215108c10c3cdc",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-07T04:14:21.409Z"
-    },
-    {
-      "title": "Principal Engineer (Voice Platform)",
-      "company": "Exotel",
-      "location": "Bengaluru",
-      "workMode": "On-site/Hybrid",
-      "remote": false,
-      "posted": "",
-      "url": "https://exotel.hire.trakstar.com/jobs/fk0znz6/",
-      "description": "Principal Engineer (Voice Platform) at Exotel Techcom Pvt Ltd exotel.in Website Back to all openings See all the jobs at Exotel Techcom Pvt Ltd here: http://exotel.recruiterbox.com/jobs Principal Engineer (Voice Platform) Bengaluru , Karnataka , India | Tech & Product | Full-time Apply with Linkedin Apply with Indeed Apply About us Exotel is the emerging market’s leading full-stack customer engagement platform and business-focused virtual telecom operator. Founded in 2011, our cloud-based product suite powers over 50 million daily engagements across voice, video, and messaging channels. Trusted by 6,000+ companies across 60+ countries—including India, Southeast Asia, the Middle East, and Africa—Exotel enables unified customer engagement for leading businesses such as Ola, Swiggy, Flipkart, GoJek, Byju’s, HDFC Bank, Zomato, and Urban Company. Our offerings include communication APIs, a modern omnichannel contact centre, and a conversational AI platform hosted on the cloud. We are a Series D company valued at $100 million with $60 million in ARR. What will you do? Influence the product roadmap as a technical leader Exploration and adoption of new technologies to improve system reliability and efficiency. Technical guidance and mentoring to the Project teams on architecture and design. Help enforce and/or tweak SLAs for existing deployments to improve efficiency. Build and improve, and enforce processes to improve efficiency. Build and guide the team for operational excellence. Stakeholder management Mentor junior engineers in the team. What do we look for? Must Haves 8+ years of experience in the VoIP domain. Bachelor's or Master's degree in computer science or equivalent. Solid knowledge of VoIP domain technologies, including SIP, SDP, RTP, RTCP. Solid knowledge of IP networking concepts, including L2/L3 routing, Subnets, VLANs,and NAT traversal. Solid knowledge of network impairments and their impact on call quality. Experience leading project teams to deliver critical software solutions. 6+ years of experience in building high-availability, scalable and fault-tolerant VoIP systems. 4+ years of experience in working with server-side VoIP applications like Asterisk, Kamailio or equivalent 3+ years of experience in working with a major cloud platform like AWS (preferred), GCP, or Azure. 2+ years of experience in the design and development of REST-based microservices. Experience in programming with one of Golang (preferred), Ruby, C/C++ Experience in scripting with shell and Python Experience with data stores such as MySQL, Postgres Good understanding of data structures, multi-threading and concurrency concepts. Proficiency in working in a Linux environment Experience working in Agile SDLC process Strong analytical, problem-solving and troubleshooting skills Excellent written and verbal communication skills Team player, flexible and able to work in a fast-paced environment A \"DevOps\" mindset. You own what you will develop. Good to Have Experience with custom development on Asterisk/Freeswitch/Kamailio/Opensips is a plus Experience with SIPp or any other SIP testing tools Experience with ISDN, WebRTC technologies Experience with Elastic Search queries and visualisation tools like Grafana, Kibana Experience with DevOps tools like Ansible, Jenkins, Terraform, Kubernetes, Git Experience with monitoring frameworks like Nagios, Prometheus Experience with developing Android, iOS-based VoIP clients Experience with Java, JavaScript languages Apply Apply with Linkedin Apply with Indeed Apply for this opening at ?apply=true Back to all openings See all the jobs at Exotel Techcom Pvt Ltd here: http://exotel.recruiterbox.com/jobs Fetching your Linkedin profile ... Application Form Apply with Linkedin Apply with Indeed First Name * Last Name Email * Phone * Resume * Current CTC * Expected CTC * Notice Period * What is your current location? * Describe your experience with VOIP and SIP Development? * Thanks for your time Apply for this opening Apply with Linkedin Apply with Indeed --> Share this opening with friends powered by Trakstar Hire",
-      "source": "Exotel Careers",
-      "jobType": "Full-time",
-      "tags": [],
-      "fitScore": 72,
-      "scoreBreakdown": {
-        "technical": 9,
-        "experience": 20,
-        "seniority": 8,
-        "domain": 15,
-        "location": 10,
-        "leadership": 10
-      },
-      "matchedSkills": [
-        "FreeSWITCH",
-        "Asterisk",
-        "SLA"
-      ],
-      "missingSkills": [],
-      "mustHavePass": true,
-      "id": "ca65bbe3da5a608a6eb5",
-      "verified": true,
-      "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-07T04:14:21.722Z"
+      "checkedAt": "2026-12-07T15:27:36.899Z"
     },
     {
       "title": "Principal Engineer (Voice4AI)",
@@ -561,7 +496,7 @@
       "id": "887051c3419b7d90d7fb",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-07T04:14:22.028Z"
+      "checkedAt": "2026-12-07T15:27:37.157Z"
     },
     {
       "title": "Product Support Engineer",
@@ -592,7 +527,7 @@
       "id": "1e1d248637210f35e134",
       "verified": true,
       "verification": "Returned as a published listing by the source API; confirm the vacancy on the employer page",
-      "checkedAt": "2026-12-07T04:14:22.300Z"
+      "checkedAt": "2026-12-07T15:27:37.373Z"
     }
   ]
 }
