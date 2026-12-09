@@ -3099,10 +3099,26 @@
           "url": "https://exotel.hire.trakstar.com/jobs/fk0ziun/",
           "location": "Bengaluru",
           "firstSeenAt": "2026-12-09T01:37:46.114Z"
+        },
+        {
+          "id": "11443d3772d9d07fe0ad",
+          "title": "Product Support Engineer - 1",
+          "company": "Exotel",
+          "url": "https://exotel.hire.trakstar.com/jobs/fk0veki/",
+          "location": "Bengaluru",
+          "firstSeenAt": "2026-12-09T13:39:00.208Z"
+        },
+        {
+          "id": "915c15e2ae702fc14c14",
+          "title": "Senior Customer Success Manager-Africa & SAARC Cluster",
+          "company": "Exotel",
+          "url": "https://exotel.hire.trakstar.com/jobs/fk0zlan/",
+          "location": "Gurugram/Bengaluru",
+          "firstSeenAt": "2026-12-09T13:39:00.208Z"
         }
       ],
-      "uniqueAvailable": 15,
-      "lastUpdatedAt": "2026-12-09T01:37:46.114Z"
+      "uniqueAvailable": 17,
+      "lastUpdatedAt": "2026-12-09T13:39:00.208Z"
     }
   }
 }
